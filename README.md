@@ -5,7 +5,8 @@ rm ./.bdk-env/specs/subtensor.json
 
 ## Run local devnet with collected state
 
-1. Checkout subtensor in `../subtensor` directory and build
+1. Checkout subtensor in `../subtensor` directory and build. It's important to match checkout commit to current Finney runtime version as close as possible.
+
 2. Execute in this directory:
 
 ```bash
