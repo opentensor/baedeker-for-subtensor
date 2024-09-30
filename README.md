@@ -1,3 +1,12 @@
+## Install baedeker
+
+```bash
+git clone https://github.com/UniqueNetwork/baedeker.git && cd baedeker
+cargo build --release
+sudo cp ./target/release/baedeker /usr/local/bin
+sudo chmod +x /usr/local/bin/baedeker
+```
+
 ## Collect Finney state
 
 ```bash
