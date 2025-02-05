@@ -22,7 +22,7 @@ alice_start=(
     "$BIN"
     --base-path /tmp/alice
     --chain="$SPEC_PATH"
-    --keystore-path=./.bdk-env/secret/keystore-subtensor-node-alice
+    --keystore-path=./.bdk-env/secret/keystore/subtensor-node-alice
     --node-key-file=./.bdk-env/secret/node/subtensor-node-alice
     --port 30334
     --rpc-port 9946
@@ -39,7 +39,7 @@ bob_start=(
     "$BIN"
     --base-path /tmp/bob
     --chain="$SPEC_PATH"
-    --keystore-path=./.bdk-env/secret/keystore-subtensor-node-bob
+    --keystore-path=./.bdk-env/secret/keystore/subtensor-node-bob
     --node-key-file=./.bdk-env/secret/node/subtensor-node-bob
     --port 30335
     --rpc-port 9935
@@ -52,7 +52,7 @@ charlie_start=(
     "$BIN"
     --base-path /tmp/charlie
     --chain="$SPEC_PATH"
-    --keystore-path=./.bdk-env/secret/keystore-subtensor-node-charlie
+    --keystore-path=./.bdk-env/secret/keystore/subtensor-node-charlie
     --node-key-file=./.bdk-env/secret/node/subtensor-node-charlie
     --port 30336
     --rpc-port 9936
