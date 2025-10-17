@@ -6,7 +6,7 @@ This repository describes how to run a local instance of Subtensor with a live n
 
 Baedeker provides chain-spec modification, key generation, and chain deployment configurator based on [jsonnet](https://jsonnet.org/) and UniqueNetwork’s [chainql](https://github.com/UniqueNetwork/chainql).
 
-To get stable version of baedeker just run:
+### Linux
 
 ```bash
 curl -L https://github.com/UniqueNetwork/baedeker/releases/download/v0.1.7/baedeker -o baedeker && chmod +x baedeker
@@ -16,6 +16,15 @@ After that, add baedeker to your PATH or copy it to `/usr/local/bin`:
 
 ```bash
 sudo mv ./baedeker /usr/local/bin
+```
+
+### MAC
+
+```bash
+git clone https://github.com/UniqueNetwork/baedeker && baedeker
+cargo build --release
+sudo mv ./target/release/baedeker /usr/local/bin
+sudo chmod +x /usr/local/bin/baedeker
 ```
 
 ## Prepare chain spec
