@@ -32,6 +32,12 @@ After that, you can run baedeker. It will download the state and prepare the spe
 ./up.sh ./forkless-data.jsonnet --tla-str=forked_spec=subtensor --tla-str=fork_source=wss://entrypoint-finney.opentensor.ai
 ```
 
+For graceful handling of broken state add this flag:
+
+```bash
+--corrupted-storage-strategy use-default
+```
+
 If you want to start with the testnet state, use `wss://test.finney.opentensor.ai` instead of `wss://entrypoint-finney.opentensor.ai`.
 
 ## Run nodes with collected state
