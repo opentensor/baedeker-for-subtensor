@@ -1,2 +1,9 @@
 /.bdk-env
 /wasm
+.env
+coding/subtensor
+config.json
+node_modules
+test_journal.txt
+.vscode/
+.idea/
