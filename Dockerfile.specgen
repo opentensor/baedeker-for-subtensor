@@ -30,12 +30,4 @@ RUN chmod +x up.sh
 # -----------------------------
 # Entrypoint
 # -----------------------------
-
-ENTRYPOINT [
-  "bash",
-  "./up.sh",
-  "./forkless-data.jsonnet",
-  "--corrupted-storage-strategy use-default",
-  "--tla-str=forked_spec=subtensor",
-  "--tla-str=fork_source=wss://archive.chain.opentensor.ai"
-]
+ENTRYPOINT ["bash","./up.sh","./forkless-data.jsonnet","--corrupted-storage-strategy use-default","--tla-str=forked_spec=subtensor","--tla-str=fork_source=wss://archive.chain.opentensor.ai"]
