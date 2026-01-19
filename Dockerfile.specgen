@@ -1,0 +1,41 @@
+FROM ubuntu:22.04
+
+# -----------------------------
+# Minimal runtime deps
+# -----------------------------
+
+RUN apt-get update && apt-get install -y \
+    bash \
+    ca-certificates \
+    && rm -rf /var/lib/apt/lists/*
+
+# -----------------------------
+# Workdir
+# -----------------------------
+
+WORKDIR /app
+
+# -----------------------------
+# Copy static repo contents
+# -----------------------------
+
+COPY . .
+
+# -----------------------------
+# Ensure script is runnable
+# -----------------------------
+
+RUN chmod +x up.sh
+
+# -----------------------------
+# Entrypoint
+# -----------------------------
+
+ENTRYPOINT [
+  "bash",
+  "./up.sh",
+  "./forkless-data.jsonnet",
+  "--corrupted-storage-strategy use-default",
+  "--tla-str=forked_spec=subtensor",
+  "--tla-str=fork_source=wss://archive.chain.opentensor.ai"
+]
